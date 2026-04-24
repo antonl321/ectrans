@@ -62,6 +62,14 @@ if( HAVE_TESTS )
       )
   endforeach()
 
+  ecbuild_add_test(TARGET ectrans_test_init_mpi_ranks
+    SOURCES trans/test_init_mpi_ranks.F90
+    LIBS ${trans} ${parkind}
+    LINKER_LANGUAGE Fortran
+    MPI 4
+    OMP 1
+  )
+
   ecbuild_add_test(TARGET ectrans_test_adjoint
     SOURCES trans/test_adjoint.F90
     LIBS ${trans} ${parkind}
