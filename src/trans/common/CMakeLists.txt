@@ -38,6 +38,7 @@ list( APPEND ectrans_common_src
   internal/setup_geom_mod.F90
   internal/shuffle_mod.F90
   internal/sump_trans0_mod.F90
+  internal/trans_comm_mod.F90
   internal/sustaonl_mod.F90
   internal/sumplat_mod.F90
   internal/sumplatb_mod.F90

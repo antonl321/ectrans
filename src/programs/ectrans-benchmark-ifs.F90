@@ -43,6 +43,7 @@ program transform_test
 use parkind1, only: jpim, jprb, jprd
 use oml_mod ,only : oml_max_threads
 use mpl_module
+use trans_comm_mod, only: mpl_groups_create, mpl_cart_coords
 use yomgstats, only: jpmaxstat
 use yomhook, only : dr_hook_init
 
